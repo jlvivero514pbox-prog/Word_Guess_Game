@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Word Guessing Game</title>
+</head>
+<body>
+
+<div class="container">
+    <h1>Word Guessing Game</h1>
+    <h6>John Larry Vivero BSIT 2D</h6>
+
+    <p id="hint"></p>
+
+    <input type="text" id="guessInput" placeholder="Enter your guess">
+    <br>
+    <button id="submitBtn">Submit</button>
+    <button id="restartBtn">Restart</button>
+
+    <p id="message"></p>
+</div>
+
+<style>
+    body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #4e73df, #1cc88a);
+    }
+
+    .container {
+        background: white;
+        padding: 40px;
+        width: 400px;
+        border-radius: 20px;
+        text-align: center;
+    }
+
+    h1 {
+        margin-bottom: 5px;
+        color: #333;
+    }
+
+    h6 {
+        margin-top: 0;
+        color: #777;
+        font-weight: normal;
+    }
+
+    #hint {
+        font-weight: bold;
+        margin: 15px 0;
+        color: #4e73df;
+    }
+
+    input {
+        padding: 12px;
+        width: 80%;
+        border-radius: 10px;
+        border: 2px solid #ddd;
+        outline: none;
+        font-size: 16px;
+        transition: 0.3s;
+    }
+
+    button {
+        padding: 12px 20px;
+        margin: 10px 5px;
+        border: none;
+        border-radius: 10px;
+        font-size: 15px;
+    }
+
+    #submitBtn {
+        background-color: #4e73df;
+        color: white;
+    }
+
+    #restartBtn {
+        background-color: #858796;
+        color: white;
+    }
+</style>
+
+<script src="script.js"></script>
+
+</body>
+</html>
